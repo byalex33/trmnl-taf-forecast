@@ -1,11 +1,11 @@
 
 <div class="layout layout--col gap--xsmall">
-  <span class="value value--small">{{ icao }}</span>
+  <span class="value value--small lg:value--large">{{ icao }}</span>
   {% for p in periods limit:4 %}
     <div class="item">
       <div class="content">
-        <span class="title title--small">{{ p.label }}</span>
-        <span class="label label--small">{{ p.wind }} {{ p.vis }}</span>
+        <span class="title title--small lg:title--large">{{ p.label }}</span>
+        <span class="label label--small lg:label--large">{{ p.wind }} {{ p.vis }}</span>
       </div>
     </div>
   {% endfor %}

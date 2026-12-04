@@ -1,10 +1,10 @@
 
 <div class="layout layout--col layout--center">
-  <span class="value value--large">{{ icao }}</span>
+  <span class="value value--large lg:value--xxlarge">{{ icao }}</span>
   {% assign p0 = periods | first %}
   {% if p0 %}
-    <span class="label">{{ p0.wind }}</span>
-    <span class="label label--small">{{ p0.vis }} · {{ p0.clouds }}</span>
+    <span class="label lg:label--large">{{ p0.wind }}</span>
+    <span class="label label--small lg:label--large">{{ p0.vis }} · {{ p0.clouds }}</span>
   {% endif %}
 </div>
 <div class="title_bar">

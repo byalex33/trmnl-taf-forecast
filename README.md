@@ -42,12 +42,12 @@ Install the `trmnlp` command with `gem install trmnl_preview` (Ruby 4 or newer),
 
 ## Custom fields
 
-- `icao` — one ICAO code, or a comma-separated list (for example `EGSH,EGLL`). Default `EGSH` (Norwich).
+- `icao` — one ICAO code (for example `EGSH`). Default `EGSH` (Norwich).
 
 ## Notes
 
 - Times are UTC (`dd/HHmmZ`).
-- With more than one airport, compact layouts use the first station. The transform also returns a `stations` array for custom markup.
+- Layouts render that single station.
 
 ## License
 

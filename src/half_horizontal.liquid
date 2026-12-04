@@ -5,8 +5,8 @@
   {% for p in periods limit:2 %}
     <div class="item">
       <div class="content">
-        <span class="title title--small">{{ p.label }} {{ p.from }}</span>
-        <span class="label label--small">{{ p.wind }} · {{ p.vis }} · {{ p.clouds }}</span>
+        <span class="title title--small lg:title--large">{{ p.label }} {{ p.from }}</span>
+        <span class="label label--small lg:label--large">{{ p.wind }} · {{ p.vis }} · {{ p.clouds }}</span>
       </div>
     </div>
   {% endfor %}
